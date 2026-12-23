@@ -1,0 +1,44 @@
+{
+  "feature_build_400_bars": {
+    "n": 300,
+    "p50_us": 20451.1,
+    "p95_us": 42721.1,
+    "p99_us": 59888.8,
+    "mean_us": 24337.7
+  },
+  "xgboost_predict_proba_1_row": {
+    "n": 1000,
+    "p50_us": 5339.5,
+    "p95_us": 10615.4,
+    "p99_us": 19733.9,
+    "mean_us": 6248.6
+  },
+  "xgboost_inplace_predict_1_row": {
+    "n": 1000,
+    "p50_us": 1015.5,
+    "p95_us": 2540.4,
+    "p99_us": 6438.8,
+    "mean_us": 1264.9
+  },
+  "xgboost_pred_contribs_1_row": {
+    "n": 300,
+    "p50_us": 7251.6,
+    "p95_us": 11276.5,
+    "p99_us": 34055.7,
+    "mean_us": 8563.2
+  },
+  "full_signal_with_explanation": {
+    "n": 300,
+    "p50_us": 51058.2,
+    "p95_us": 73537.5,
+    "p99_us": 93996.2,
+    "mean_us": 54212.8
+  },
+  "riskguard_evaluate": {
+    "n": 20000,
+    "p50_us": 23.5,
+    "p95_us": 71.1,
+    "p99_us": 172.5,
+    "mean_us": 38.9
+  }
+}

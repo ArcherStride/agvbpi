@@ -1,0 +1,21 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Secrets & local state
+.env
+*.env
+!.env.example
+backend/data/.secret_key
+backend/data/*.db
+backend/data/events/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
